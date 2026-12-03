@@ -1,1 +1,1 @@
-rustdesk/rustdesk-server:latest
+amazoncorretto:17.0.21
